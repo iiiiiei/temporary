@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 04:49:03",
-  "currentBalance": 46.61,
+  "updateTime": "2026-11-30 10:53:14",
+  "currentBalance": 46.16,
   "latestRecharge": "2026年11月28日 充值 50.00元",
   "dataRange": {
     "startDate": "2026-09-18",
@@ -10,8 +10,8 @@
   "daily": [
     {
       "dateText": "11月30日 今天",
-      "total": 1.05,
-      "compareBase": 6.42,
+      "total": 1.5,
+      "compareBase": 6.97,
       "hasBaseline": true,
       "profile": {
         "day": [
@@ -20,11 +20,11 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          0.01,
+          0.02,
+          0.02,
+          0.02,
+          0.01,
           0,
           0,
           0,
@@ -45,7 +45,7 @@
           0.01,
           0.01,
           0.02,
-          0,
+          0.37,
           0,
           0,
           0,
@@ -70,7 +70,7 @@
     },
     {
       "dateText": "11月29日 昨天",
-      "total": 6.42,
+      "total": 6.97,
       "compareBase": 6.87,
       "hasBaseline": true,
       "profile": {
@@ -124,7 +124,7 @@
           0.69,
           0.34,
           0.37,
-          0
+          0.55
         ]
       }
     }
@@ -132,12 +132,12 @@
   "weekly": [
     {
       "rangeText": "11月29日-12月5日 平均",
-      "dailyAvg": 3.74,
+      "dailyAvg": 4.23,
       "compareBase": 43.37,
       "hasBaseline": true,
       "day": [
-        2.94,
-        0,
+        3.26,
+        0.08,
         0,
         0,
         0,
@@ -145,8 +145,8 @@
         0
       ],
       "night": [
-        3.48,
-        1.05,
+        3.71,
+        1.42,
         0,
         0,
         0,
@@ -200,7 +200,7 @@
   "monthly": [
     {
       "name": "11月 平均",
-      "dailyAvg": 5.27,
+      "dailyAvg": 5.25,
       "compareBase": 128.98,
       "hasBaseline": true,
       "weeks": [
@@ -326,8 +326,8 @@
         },
         {
           "day": [
-            2.94,
-            0,
+            3.26,
+            0.08,
             0,
             0,
             0,
@@ -335,8 +335,8 @@
             0
           ],
           "night": [
-            3.48,
-            1.05,
+            3.71,
+            1.42,
             0,
             0,
             0,
