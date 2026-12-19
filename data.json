@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updateTime": "2026-12-19 06:20:37",
-  "currentBalance": 79.56,
+  "updateTime": "2026-12-19 09:32:52",
+  "currentBalance": 79.08,
   "latestRecharge": "2026年12月14日 充值 100.00元",
   "dataRange": {
     "startDate": "2026-09-18",
@@ -10,8 +10,8 @@
   "daily": [
     {
       "dateText": "12月19日 今天",
-      "total": 0.62,
-      "compareBase": 5.5,
+      "total": 1.1,
+      "compareBase": 5.82,
       "hasBaseline": true,
       "profile": {
         "day": [
@@ -21,9 +21,9 @@
           0,
           0,
           0.41,
-          0,
-          0,
-          0,
+          0.02,
+          0.02,
+          0.44,
           0,
           0,
           0,
@@ -70,7 +70,7 @@
     },
     {
       "dateText": "12月18日 昨天",
-      "total": 5.5,
+      "total": 5.82,
       "compareBase": 3.8,
       "hasBaseline": true,
       "profile": {
@@ -124,7 +124,7 @@
           0.55,
           0.15,
           0.35,
-          0
+          0.32
         ]
       }
     }
@@ -132,7 +132,7 @@
   "weekly": [
     {
       "rangeText": "12月13日-19日 平均",
-      "dailyAvg": 5.5,
+      "dailyAvg": 5.61,
       "compareBase": 42.24,
       "hasBaseline": true,
       "day": [
@@ -141,8 +141,8 @@
         1.67,
         1.72,
         1.11,
-        3.1,
-        0.41
+        3.18,
+        0.89
       ],
       "night": [
         4.22,
@@ -150,7 +150,7 @@
         2.68,
         8.43,
         2.69,
-        2.4,
+        2.64,
         0.21
       ],
       "dates": [
@@ -200,7 +200,7 @@
   "monthly": [
     {
       "name": "12月 平均",
-      "dailyAvg": 6.04,
+      "dailyAvg": 6.03,
       "compareBase": 160.73,
       "hasBaseline": true,
       "weeks": [
@@ -271,8 +271,8 @@
             1.67,
             1.72,
             1.11,
-            3.1,
-            0.41
+            3.18,
+            0.89
           ],
           "night": [
             4.22,
@@ -280,7 +280,7 @@
             2.68,
             8.43,
             2.69,
-            2.4,
+            2.64,
             0.21
           ],
           "dates": [
