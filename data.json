@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updateTime": "2026-12-19 09:32:52",
-  "currentBalance": 79.08,
+  "updateTime": "2026-12-19 16:25:02",
+  "currentBalance": 78.03,
   "latestRecharge": "2026年12月14日 充值 100.00元",
   "dataRange": {
     "startDate": "2026-09-18",
@@ -10,7 +10,7 @@
   "daily": [
     {
       "dateText": "12月19日 今天",
-      "total": 1.1,
+      "total": 2.15,
       "compareBase": 5.82,
       "hasBaseline": true,
       "profile": {
@@ -24,13 +24,13 @@
           0.02,
           0.02,
           0.44,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          0.03,
+          0.02,
+          0.02,
+          0.03,
+          0.47,
+          0.23,
+          0.25,
           0,
           0,
           0,
@@ -132,7 +132,7 @@
   "weekly": [
     {
       "rangeText": "12月13日-19日 平均",
-      "dailyAvg": 5.61,
+      "dailyAvg": 5.76,
       "compareBase": 42.24,
       "hasBaseline": true,
       "day": [
@@ -142,7 +142,7 @@
         1.72,
         1.11,
         3.18,
-        0.89
+        1.94
       ],
       "night": [
         4.22,
@@ -200,7 +200,7 @@
   "monthly": [
     {
       "name": "12月 平均",
-      "dailyAvg": 6.03,
+      "dailyAvg": 5.99,
       "compareBase": 160.73,
       "hasBaseline": true,
       "weeks": [
@@ -272,7 +272,7 @@
             1.72,
             1.11,
             3.18,
-            0.89
+            1.94
           ],
           "night": [
             4.22,
