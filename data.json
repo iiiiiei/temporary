@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updateTime": "2026-12-29 06:53:32",
-  "currentBalance": 32.06,
+  "updateTime": "2026-12-29 12:49:38",
+  "currentBalance": 28.88,
   "latestRecharge": "2026年12月22日 充值 100.00元",
   "dataRange": {
     "startDate": "2026-09-18",
@@ -10,8 +10,8 @@
   "daily": [
     {
       "dateText": "12月29日 今天",
-      "total": 6.3,
-      "compareBase": 25.21,
+      "total": 9.48,
+      "compareBase": 26.29,
       "hasBaseline": true,
       "profile": {
         "day": [
@@ -21,12 +21,12 @@
           0,
           0,
           1.41,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          1.05,
+          1.03,
+          0.7,
+          0.02,
+          0.01,
+          0.37,
           0,
           0,
           0,
@@ -70,7 +70,7 @@
     },
     {
       "dateText": "12月28日 昨天",
-      "total": 25.21,
+      "total": 26.29,
       "compareBase": 31.7,
       "hasBaseline": true,
       "profile": {
@@ -124,7 +124,7 @@
           0.91,
           1.47,
           1.19,
-          0
+          1.08
         ]
       }
     }
@@ -132,13 +132,13 @@
   "weekly": [
     {
       "rangeText": "12月27日-1月2日 平均",
-      "dailyAvg": 21.07,
+      "dailyAvg": 22.49,
       "compareBase": 79.34,
       "hasBaseline": true,
       "day": [
         12.19,
-        7.9,
-        1.41,
+        8.08,
+        4.59,
         0,
         0,
         0,
@@ -146,7 +146,7 @@
       ],
       "night": [
         19.51,
-        17.31,
+        18.21,
         4.89,
         0,
         0,
@@ -200,7 +200,7 @@
   "monthly": [
     {
       "name": "12月 平均",
-      "dailyAvg": 9.1,
+      "dailyAvg": 9.16,
       "compareBase": 160.73,
       "hasBaseline": true,
       "weeks": [
@@ -327,8 +327,8 @@
         {
           "day": [
             12.19,
-            7.9,
-            1.41,
+            8.08,
+            4.59,
             0,
             0,
             0,
@@ -336,7 +336,7 @@
           ],
           "night": [
             19.51,
-            17.31,
+            18.21,
             4.89,
             0,
             0,
