@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 05:27:41",
-  "currentBalance": 19.83,
+  "updateTime": "2026-12-30 10:08:00",
+  "currentBalance": 19.73,
   "latestRecharge": "2026年12月22日 充值 100.00元",
   "dataRange": {
     "startDate": "2026-09-18",
@@ -10,8 +10,8 @@
   "daily": [
     {
       "dateText": "12月30日 今天",
-      "total": 3.2,
-      "compareBase": 14.32,
+      "total": 3.3,
+      "compareBase": 15.32,
       "hasBaseline": true,
       "profile": {
         "day": [
@@ -20,11 +20,11 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          0.01,
+          0.02,
+          0.02,
+          0.03,
+          0.02,
           0,
           0,
           0,
@@ -70,7 +70,7 @@
     },
     {
       "dateText": "12月29日 昨天",
-      "total": 14.32,
+      "total": 15.32,
       "compareBase": 26.29,
       "hasBaseline": true,
       "profile": {
@@ -124,7 +124,7 @@
           0.8,
           0.93,
           1.04,
-          0
+          1.01
         ]
       }
     }
@@ -132,14 +132,14 @@
   "weekly": [
     {
       "rangeText": "12月27日-1月2日 平均",
-      "dailyAvg": 18.88,
+      "dailyAvg": 19.15,
       "compareBase": 79.34,
       "hasBaseline": true,
       "day": [
         12.19,
         8.08,
-        4.68,
-        0,
+        3.3,
+        0.1,
         0,
         0,
         0
@@ -147,7 +147,7 @@
       "night": [
         19.51,
         18.21,
-        9.64,
+        12.01,
         3.2,
         0,
         0,
@@ -200,7 +200,7 @@
   "monthly": [
     {
       "name": "12月 平均",
-      "dailyAvg": 9.22,
+      "dailyAvg": 9.18,
       "compareBase": 160.73,
       "hasBaseline": true,
       "weeks": [
@@ -328,8 +328,8 @@
           "day": [
             12.19,
             8.08,
-            4.68,
-            0,
+            3.3,
+            0.1,
             0,
             0,
             0
@@ -337,7 +337,7 @@
           "night": [
             19.51,
             18.21,
-            9.64,
+            12.01,
             3.2,
             0,
             0,
